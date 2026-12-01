@@ -63,30 +63,19 @@
     <div class="welcome-card">
         <img src="https://lh3.googleusercontent.com/d/1mXvF1-nkmvfyg2EaI2O-Dh4kjP4390WX" alt="Logo" class="logo-img">
         <h5 class="fw-bold text-success mb-1">E-Ujian MTsN 1 Kota Sungai Penuh</h5>
-        <p class="text-dark fw-bold mb-4">Pilih kelas Anda untuk masuk</p>
+        <p class="text-dark fw-bold mb-4">Silakan pilih menu di bawah</p>
 
         <!-- ================================================================
-             GANTI 3 URL di bawah dengan URL /exec masing-masing SHARD.
-             Atur pembagiannya per kelompok kelas, mis:
-               Shard 1 (akun alfajri.hs17)        -> Kelas 7
-               Shard 2 (akun mtsnsungaipenuh)    -> Kelas 8
-               Shard 3 (akun alfajrilevlev)      -> Kelas 9
-             Kalau suatu kelas punya >1 shard, tombol bisa digandakan.
+             VERSI TUNGGAL (tanpa shard).
+             Kedua tombol mengarah ke SATU app /exec yang sama.
+             URL di bawah = project PUSAT. Kalau mode shard dimatikan
+             (property MODE dihapus/kosong), project ini berfungsi
+             sebagai app tunggal biasa — tidak perlu URL lain.
              ================================================================ -->
-        <a href="https://script.google.com/macros/s/AKfycbyH_wGwtxC3fCqF8sie_DBBXGvdUOU4Ll-lBmfdAExsiz_UKfvaInJqIXEYiraAnOyZ/exec" class="btn btn-success btn-lg w-100 fw-bold py-3 mb-3 shadow-sm btn-shard">
-            <i class="bi bi-mortarboard me-2"></i> SISWA KELAS 7
+        <a href="https://script.google.com/macros/s/AKfycby4I_CzQgFxp6rsxjUZN7uOC3jtJ7cDejsS7QTEL8aLrH2Vlm83k4zeOwolY9mt9aQ8/exec?role=siswa" class="btn btn-success btn-lg w-100 fw-bold py-3 mb-3 shadow-sm btn-shard">
+            <i class="bi bi-pencil-square me-2"></i> SISWA - MULAI UJIAN
         </a>
-        <a href="https://script.google.com/macros/s/AKfycbynUl-fNVs1q1wD18i0hvVoDy7FKTHytOWWcyXm0ChIiYR70MABDbEwKf0XlMZvBtVt/exec" class="btn btn-success btn-lg w-100 fw-bold py-3 mb-3 shadow-sm btn-shard">
-            <i class="bi bi-mortarboard me-2"></i> SISWA KELAS 8
-        </a>
-        <a href="https://script.google.com/macros/s/AKfycbz_sEMJ3rFZ4rzdliFDaD7JOkXyoDLEGF5a_Ynh3XnABLP0saDl7C8jvZ1-1MGz5OLhWg/exec" class="btn btn-success btn-lg w-100 fw-bold py-3 mb-3 shadow-sm btn-shard">
-            <i class="bi bi-mortarboard me-2"></i> SISWA KELAS 9
-        </a>
-
-        <hr class="my-4">
-
-        <!-- Panel admin/guru: SELALU pakai URL project PUSAT (akun alfajri.lev) -->
-        <a href="https://script.google.com/macros/s/AKfycby4I_CzQgFxp6rsxjUZN7uOC3jtJ7cDejsS7QTEL8aLrH2Vlm83k4zeOwolY9mt9aQ8/exec" class="btn btn-outline-success w-100 fw-bold btn-admin py-2">
+        <a href="https://script.google.com/macros/s/AKfycby4I_CzQgFxp6rsxjUZN7uOC3jtJ7cDejsS7QTEL8aLrH2Vlm83k4zeOwolY9mt9aQ8/exec?role=staf" class="btn btn-outline-success w-100 fw-bold btn-admin py-2">
             <i class="bi bi-person-gear me-2"></i> PANEL GURU / ADMIN
         </a>
 
